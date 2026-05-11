@@ -4,4 +4,4 @@ Welcome to the 3D-Video-Game wiki!
 
 [Credits](https://github.com/EvanPlays676/3D-Video-Game/wiki/Credits)
 
-[How To Play](url)
+[How To Play](https://github.com/EvanPlays676/3D-Video-Game/wiki/How-To-Play)
