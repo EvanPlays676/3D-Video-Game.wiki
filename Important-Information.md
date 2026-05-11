@@ -1,1 +1,0 @@
-This game is for a PC/Laptop/Chromebook and will not work on any mobile device.
