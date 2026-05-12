@@ -1,0 +1,1 @@
+This game took me 2 years to make the first version of the game, I started making it in 2024 and finished in the beginning of 2026. It took a lot of fails to get this game working right. I encoded all the assets to base64 so that it works offline. I used Visual Studio Code to make this.
